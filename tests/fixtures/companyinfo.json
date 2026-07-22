@@ -1,0 +1,18 @@
+{
+  "CompanyName": "Sandbox Roasters Inc.",
+  "LegalName": "Sandbox Roasters Incorporated",
+  "Country": "CA",
+  "Email": { "Address": "books@sandboxroasters.example" },
+  "FiscalYearStartMonth": "January",
+  "CompanyAddr": {
+    "Line1": "88 Front Street",
+    "City": "Toronto",
+    "CountrySubDivisionCode": "ON",
+    "PostalCode": "M5J 2N8",
+    "Country": "CA"
+  },
+  "Id": "1",
+  "SyncToken": "4",
+  "domain": "QBO",
+  "sparse": false
+}

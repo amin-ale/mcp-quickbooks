@@ -1,0 +1,19 @@
+[
+  {
+    "Id": "201",
+    "SyncToken": "0",
+    "TxnDate": "2026-07-05",
+    "TotalAmt": 900.00,
+    "CustomerRef": { "value": "2", "name": "Bluepeak Analytics" },
+    "Line": [
+      {
+        "Amount": 900.00,
+        "LinkedTxn": [{ "TxnId": "102", "TxnType": "Invoice" }]
+      }
+    ],
+    "CurrencyRef": { "value": "CAD" },
+    "MetaData": { "CreateTime": "2026-07-05T14:12:00-04:00", "LastUpdatedTime": "2026-07-05T14:12:00-04:00" },
+    "domain": "QBO",
+    "sparse": false
+  }
+]

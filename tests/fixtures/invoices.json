@@ -1,0 +1,72 @@
+[
+  {
+    "Id": "101",
+    "SyncToken": "0",
+    "DocNumber": "1042",
+    "TxnDate": "2026-07-01",
+    "DueDate": "2026-07-15",
+    "CustomerRef": { "value": "1", "name": "Aurora Design Studio" },
+    "BillEmail": { "Address": "ap@auroradesign.example" },
+    "Line": [
+      {
+        "Id": "1",
+        "Amount": 1240.50,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Backend integration retainer",
+        "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Services" }, "Qty": 1, "UnitPrice": 1240.50 }
+      }
+    ],
+    "TotalAmt": 1240.50,
+    "Balance": 1240.50,
+    "CurrencyRef": { "value": "CAD" },
+    "MetaData": { "CreateTime": "2026-07-01T09:00:00-04:00", "LastUpdatedTime": "2026-07-01T09:00:00-04:00" },
+    "domain": "QBO",
+    "sparse": false
+  },
+  {
+    "Id": "102",
+    "SyncToken": "2",
+    "DocNumber": "1043",
+    "TxnDate": "2026-06-20",
+    "DueDate": "2026-07-04",
+    "CustomerRef": { "value": "2", "name": "Bluepeak Analytics" },
+    "Line": [
+      {
+        "Id": "1",
+        "Amount": 900.00,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "Data pipeline audit",
+        "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Services" }, "Qty": 6, "UnitPrice": 150.00 }
+      }
+    ],
+    "TotalAmt": 900.00,
+    "Balance": 0.00,
+    "CurrencyRef": { "value": "CAD" },
+    "MetaData": { "CreateTime": "2026-06-20T10:30:00-04:00", "LastUpdatedTime": "2026-07-05T14:12:00-04:00" },
+    "domain": "QBO",
+    "sparse": false
+  },
+  {
+    "Id": "103",
+    "SyncToken": "0",
+    "DocNumber": "1044",
+    "TxnDate": "2026-05-10",
+    "DueDate": "2026-05-24",
+    "CustomerRef": { "value": "3", "name": "Cedar & Co Bakery" },
+    "Line": [
+      {
+        "Id": "1",
+        "Amount": 320.00,
+        "DetailType": "SalesItemLineDetail",
+        "Description": "One-off consultation",
+        "SalesItemLineDetail": { "ItemRef": { "value": "1", "name": "Services" }, "Qty": 2, "UnitPrice": 160.00 }
+      }
+    ],
+    "TotalAmt": 320.00,
+    "Balance": 320.00,
+    "CurrencyRef": { "value": "CAD" },
+    "MetaData": { "CreateTime": "2026-05-10T08:00:00-04:00", "LastUpdatedTime": "2026-05-10T08:00:00-04:00" },
+    "domain": "QBO",
+    "sparse": false
+  }
+]

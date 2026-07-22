@@ -1,0 +1,60 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "name": "io.github.amin-ale/mcp-quickbooks",
+  "description": "QuickBooks Online MCP server: OAuth 2.1 + PKCE, invoices/customers/payments CRUD, account-summary resources, stdio and Streamable HTTP.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/amin-ale/mcp-quickbooks",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "registryBaseUrl": "https://pypi.org",
+      "identifier": "mcp-quickbooks",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "runtimeArguments": [
+        {
+          "type": "positional",
+          "value": "stdio",
+          "isRequired": true,
+          "description": "Run the server over stdio."
+        }
+      ],
+      "environmentVariables": [
+        {
+          "name": "QBO_CLIENT_ID",
+          "description": "Intuit app client id.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "QBO_CLIENT_SECRET",
+          "description": "Intuit app client secret.",
+          "isRequired": true,
+          "isSecret": true
+        },
+        {
+          "name": "QBO_ENVIRONMENT",
+          "description": "sandbox or production.",
+          "isRequired": false,
+          "default": "sandbox"
+        },
+        {
+          "name": "QBO_REALM_ID",
+          "description": "QuickBooks company (realm) id.",
+          "isRequired": false
+        },
+        {
+          "name": "QBO_SCOPES",
+          "description": "Space-separated OAuth scopes; defaults to accounting only.",
+          "isRequired": false,
+          "default": "com.intuit.quickbooks.accounting"
+        }
+      ]
+    }
+  ]
+}
