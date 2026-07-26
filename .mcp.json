@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quickbooks": {
+      "command": "uvx",
+      "args": ["mcp-quickbooks", "stdio"]
+    }
+  }
+}

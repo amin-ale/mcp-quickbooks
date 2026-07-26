@@ -1,12 +1,21 @@
 [project]
 name = "mcp-quickbooks"
 version = "0.1.0"
-description = "QuickBooks Online MCP server: OAuth 2.1 + PKCE, invoices/customers/payments CRUD, account-summary resources, stdio and Streamable HTTP transports."
+description = "QuickBooks Online MCP server for invoices, customers, and payments. OAuth 2.1 + PKCE, stdio/HTTP."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
 authors = [{ name = "Amin Ale", email = "amin.ale.business@gmail.com" }]
-keywords = ["mcp", "quickbooks", "quickbooks-online", "accounting", "oauth", "model-context-protocol"]
+keywords = [
+    "mcp",
+    "quickbooks",
+    "quickbooks-online",
+    "quickbooks-online-api",
+    "intuit",
+    "accounting",
+    "oauth",
+    "model-context-protocol",
+]
 
 dependencies = [
     "mcp==1.28.1",

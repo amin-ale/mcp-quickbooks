@@ -199,6 +199,13 @@ class AuthManager:
         self._tokens: TokenSet | None = None
 
     def _current(self) -> TokenSet:
+        if not self.settings.client_id or not self.settings.client_secret:
+            raise AuthError(
+                "QuickBooks credentials are not configured. Set QBO_CLIENT_ID and QBO_CLIENT_SECRET, "
+                "then run the auth command to authorize the app.",
+                status=401,
+                code="401",
+            )
         if self._tokens is None:
             self._tokens = self.store.load()
         if self._tokens is None:

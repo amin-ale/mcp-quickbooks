@@ -1,8 +1,10 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.amin-ale/mcp-quickbooks",
-  "description": "QuickBooks Online MCP server: OAuth 2.1 + PKCE, invoices/customers/payments CRUD, account-summary resources, stdio and Streamable HTTP.",
+  "title": "QuickBooks Online MCP Server",
+  "description": "QuickBooks Online MCP server for invoices, customers, and payments. OAuth 2.1 + PKCE, stdio/HTTP.",
   "version": "0.1.0",
+  "websiteUrl": "https://amin-ale.github.io/portfolio-site/offer-mcp.html",
   "repository": {
     "url": "https://github.com/amin-ale/mcp-quickbooks",
     "source": "github"
