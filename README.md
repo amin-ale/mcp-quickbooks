@@ -4,7 +4,7 @@
 [![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](./LICENSE)
 
-A production-shaped [Model Context Protocol](https://modelcontextprotocol.io) server for **QuickBooks Online**, built on the official Python MCP SDK (FastMCP). It gives an LLM agent typed, least-privilege tools to create, read, update, delete, list, and search **invoices, customers, and payments**, plus read-only resources for company and receivables summaries, all behind a real OAuth 2.1 authorization-code + PKCE flow with automatic token refresh, client-side rate limiting that honors QuickBooks throttles, and structured, actionable error responses. It runs over both stdio and Streamable HTTP.
+A production-shaped MCP ([Model Context Protocol](https://modelcontextprotocol.io)) server for **QuickBooks Online**, built on the official Python MCP SDK (FastMCP). It gives an LLM agent typed, least-privilege tools to create, read, update, delete, list, and search **invoices, customers, and payments**, plus read-only resources for company and receivables summaries, all behind a real OAuth 2.1 authorization-code + PKCE flow with automatic token refresh, client-side rate limiting that honors QuickBooks throttles, and structured, actionable error responses. It runs over both stdio and Streamable HTTP.
 
 ## Architecture
 
